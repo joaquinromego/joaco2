@@ -1,0 +1,40 @@
+ #tituloprincipal {
+    font-size: 2.5em;
+    color: darkblue;
+    border: 1px solid black;
+    }
+
+    h2{
+        color: blue;
+        font-size: 25px;
+    }
+
+    p {
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+    
+    .destacado {
+        background-color: yellow;
+        font-style: italic;
+        padding: 10px;
+    }
+
+    table, tr, td {
+        border: 1px solid black;
+
+    }
+
+    table {
+        border-collapse: collapse;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    td {
+        padding: 8px;
+    }
+
+    tr:nth-child(even){
+        background-color: gray;
+    }
